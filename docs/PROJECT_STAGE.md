@@ -5,10 +5,10 @@ Update this at the end of each phase or when something significant shifts.
 
 ---
 
-## Current stage: Polishing
+## Current stage: Shipped
 
 **Started:** 2026-04-06
-**Target:** All acceptance criteria verified, mobile layout confirmed, docs current
+**Completed:** 2026-04-07
 
 ---
 
@@ -21,15 +21,16 @@ Update this at the end of each phase or when something significant shifts.
 - All components built: ScorePanel, Dartboard (inline SVG), TurnInput
 - Full game loop wired end-to-end and manually tested — all rules verified correct
 - Light green theme applied throughout
+- Phase 3 testing completed and approved: all acceptance criteria verified, mobile layout confirmed
+- Confirm turn UX improved: unset darts count as misses, inline confirmation panel added
 
 ## In progress
 
-- Phase 3 polish
+- None
 
 ## Up next
 
-- Work through Phase 3 checklist in docs/TASKS.md
-- Verify all acceptance criteria from docs/PRODUCT_REQUIREMENTS.md
+- Backlog items (optional): localStorage persistence, dark mode
 
 ## Blockers
 

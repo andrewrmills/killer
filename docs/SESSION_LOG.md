@@ -43,3 +43,19 @@ Brief notes from each working session. Keep entries short — a few bullet point
 
 **Next session:**
 - Phase 3 polish: mobile layout review, acceptance criteria checklist, docs tidy
+
+### 2026-04-07
+
+**Worked on:** Phase 3 polish and confirm-turn UX improvement
+
+**Completed:**
+- Phase 3 testing carried out and approved: all end-to-end scenarios verified (2-player game, manual End Game with tied lives, draw edge case)
+- Mobile layout, touch targets, dartboard segment order, and turn summary notifications all confirmed correct
+- All acceptance criteria from PRODUCT_REQUIREMENTS.md verified
+- Confirm turn UX changed: unset darts now count as misses (no longer required to enter all 3); inline confirmation panel added showing all 3 dart choices with Edit / Accept actions
+
+**Blockers / open questions:**
+- None
+
+**Next session:**
+- Backlog items if desired: localStorage persistence (Resume prompt on refresh), dark mode

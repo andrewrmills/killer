@@ -68,6 +68,21 @@ Use React + Vite (plain SPA) instead of the next-supabase template. The scaffold
 
 **Consequences:** Tailwind installed and configured at project init. File structure suggestion in prompt updated from `.jsx` to `.tsx`.
 
+### 2026-04-07 — Confirm turn: unset darts counted as misses with inline confirmation panel
+
+**Context:**
+The original TurnInput required all 3 darts to be entered before the Confirm Turn button was enabled. In practice this was friction — a player who misses a dart shouldn't need to explicitly select "Miss" for each unentered dart.
+
+**Decision:**
+Unset darts are treated as misses. The Confirm Turn button is always enabled. Clicking it shows an inline confirmation panel within the same card, listing all 3 dart choices (with unset ones labelled "Miss (not entered)"). The player can Edit (return to input with selections intact) or Accept (commit the turn).
+
+**Alternatives considered:**
+- Keep the all-3-required gate: predictable, but unnecessary friction.
+- Use a modal/overlay: more visually prominent but heavier; inline panel fits the existing card layout better on mobile.
+
+**Consequences:**
+`toEntry()` already treated `'unset'` as a miss — no game logic changes required. Change is contained to `TurnInput.tsx`.
+
 ### 2026-04-06 — Defer localStorage persistence
 
 **Context:** Prompt marks localStorage persistence (with Resume prompt) as optional.

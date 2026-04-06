@@ -77,15 +77,16 @@ This is the living task list. Keep it current as work progresses.
 
 ## Phase 3 — Polish and ship
 
-- [ ] End-to-end test: full 2-player game to completion
-- [ ] End-to-end test: manual End Game with tied lives
-- [ ] End-to-end test: edge case — all players eliminated in one turn (draw)
-- [ ] Review mobile layout: portrait phone, no scroll required
-- [ ] Check all touch targets are finger-friendly
-- [ ] Verify dartboard segment order is correct
-- [ ] Review turn summary notifications for all events
-- [ ] Verify all acceptance criteria from docs/PRODUCT_REQUIREMENTS.md
-- [ ] Update docs (SESSION_LOG, DECISION_LOG) and mark phase complete
+- [x] End-to-end test: full 2-player game to completion
+- [x] End-to-end test: manual End Game with tied lives
+- [x] End-to-end test: edge case — all players eliminated in one turn (draw)
+- [x] Review mobile layout: portrait phone, no scroll required
+- [x] Check all touch targets are finger-friendly
+- [x] Verify dartboard segment order is correct
+- [x] Review turn summary notifications for all events
+- [x] Verify all acceptance criteria from docs/PRODUCT_REQUIREMENTS.md
+- [x] Confirm turn UX: unset darts treated as miss, confirmation panel added (2026-04-07)
+- [x] Update docs (SESSION_LOG, DECISION_LOG) and mark phase complete
 
 ---
 
