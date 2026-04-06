@@ -1,20 +1,17 @@
-# Risks, Assumptions, and Dependencies
+# Risks, Assumptions, and Dependencies — Killer Darts Scorer
 
-Keep this document updated as the project evolves. Knowing what you are assuming
-and what could go wrong is more valuable than pretending everything is certain.
+Keep this document updated as the project evolves.
 
 ---
 
 ## Risks
 
-Things that could go wrong and affect the project's success.
-
 | Risk | Likelihood | Impact | Mitigation |
 |------|-----------|--------|------------|
-| Scope expands beyond the original brief | Medium | High | Keep a clear non-goals list; review scope at the start of each phase |
-| Key dependency changes its API or becomes unavailable | Low | High | Pin dependency versions; identify alternatives early |
-| Technical approach turns out to be wrong | Low | Medium | Validate architecture with a small spike before full build |
-| _[Add a project-specific risk]_ | — | — | — |
+| SVG dartboard geometry is complex to get exactly right | Medium | Medium | Implement and verify segment order early; use a reference diagram |
+| Game logic edge cases (e.g. multiple eliminations in one turn) cause bugs | Medium | High | Implement logic as pure functions with unit tests before wiring UI |
+| Mobile layout breaks if score panel or dartboard is too tall | Medium | High | Test on a real phone early; use mobile-first CSS from the start |
+| Scope expands (e.g. rules variants, animations) beyond original brief | Low | Medium | Keep non-goals list visible; flag any scope additions explicitly |
 
 **Scale:** Likelihood and Impact are Low / Medium / High.
 
@@ -22,18 +19,20 @@ Things that could go wrong and affect the project's success.
 
 ## Assumptions
 
-Things being treated as true without full verification.
-
-- The next-supabase template is appropriate for the scope of this project
-- Development will be done locally before any deployment or sharing
-- _[Add project-specific assumptions]_
+- The app will be used on a modern mobile browser (Chrome/Safari on iOS/Android)
+- No deployment or hosting is required — local dev build is sufficient for this session
+- The `next-supabase` scaffold template is **not** used; the project starts fresh with Vite
+- localStorage persistence is deferred to backlog — not in scope for initial build
+- Tailwind CSS is used for styling
+- TypeScript is used throughout (`.ts` / `.tsx`)
 
 ---
 
 ## Dependencies
 
-Things this project relies on that are outside direct control.
-
 | Dependency | Type | Risk level | Notes |
 |------------|------|------------|-------|
-| _[Additional dependency]_ | _[Type]_ | — | — |
+| React | npm / runtime | Low | Stable; widely used |
+| Vite | npm / build tool | Low | Stable; fast HMR |
+| Tailwind CSS | npm / styling | Low | Optional — plain CSS is a valid alternative |
+| Node.js (local) | Dev tooling | Low | Required to run Vite dev server |

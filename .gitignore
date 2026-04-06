@@ -1,18 +1,12 @@
 # Dependencies
-/node_modules
-/.pnp
-.pnp.js
-.yarn/install-state.gz
+node_modules/
 
-# Testing
-/coverage
+# Build output
+dist/
 
-# Next.js
-/.next/
-/out/
-
-# Production
-/build
+# Vite
+*.local
+.vite/
 
 # Misc
 .DS_Store
@@ -26,9 +20,5 @@ yarn-error.log*
 # Local env files
 .env*.local
 
-# Vercel
-.vercel
-
 # TypeScript
 *.tsbuildinfo
-next-env.d.ts

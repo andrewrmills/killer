@@ -1,35 +1,39 @@
-# Project Stage
+# Project Stage — Killer Darts Scorer
 
 Track the current phase of the project and what has been completed.
 Update this at the end of each phase or when something significant shifts.
 
 ---
 
-## Current stage: Planning
+## Current stage: Polishing
 
-**Started:** 2026-04-01  
-**Target:** Setup complete and core build ready to begin
+**Started:** 2026-04-06
+**Target:** All acceptance criteria verified, mobile layout confirmed, docs current
 
 ---
 
 ## What has been done
 
-- Project initialised with base documentation
-- CLAUDE.md, docs/PROJECT_BRIEF.md, docs/TASKS.md, and supporting docs generated
+- Full documentation populated from prompt
+- Vite + React + TypeScript + Tailwind CSS project scaffolded from scratch
+- All game logic implemented as pure functions with 38 unit tests (all passing)
+- All screens built: PlayerRegistration, RoundZero, MainGame, GameOver
+- All components built: ScorePanel, Dartboard (inline SVG), TurnInput
+- Full game loop wired end-to-end and manually tested — all rules verified correct
+- Light green theme applied throughout
 
 ## In progress
 
-- Reviewing and filling in project documentation
-- Confirming architecture and technology choices
+- Phase 3 polish
 
 ## Up next
 
-- Complete docs/TECHNICAL_SPEC.md and docs/PRODUCT_REQUIREMENTS.md
-- Begin Phase 1 tasks in docs/TASKS.md
+- Work through Phase 3 checklist in docs/TASKS.md
+- Verify all acceptance criteria from docs/PRODUCT_REQUIREMENTS.md
 
 ## Blockers
 
-- _None currently — update this if anything blocks progress_
+- None
 
 ---
 
